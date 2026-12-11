@@ -6,18 +6,18 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 5.23.53.44
+  server: 185.178.208.167
   port: 443
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  uuid: 22d00afb-5cfd-0001-b0f1-f5905bd9b6af
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baza221.wba-pn.ru
+  servername: bioton-trade.ru
   network: ws
   ws-opts:
-    path: /
+    path: /session-ws
     headers:
-      Host: 5.23.53.44
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
