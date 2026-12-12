@@ -5,129 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - xiaohe
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 02 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 03 - xiaohe
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 04 - xiaohe
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 05 - xiaohe
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 06 - xiaohe
-  type: vmess
-  server: 91.134.35.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 07 - xiaohe
-  type: vless
-  server: d1vz8dy683j0c3.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: d1vz8dy683j0c3.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d1vz8dy683j0c3.cloudfront.net
-- name: 🇫🇷 法国 (France) 08 - xiaohe
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 09 - xiaohe
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 10 - xiaohe
-  type: vmess
-  server: 172.99.189.239
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 11 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 12 - xiaohe
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -138,21 +15,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 13 - xiaohe
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
+- name: 🇫🇷 法国 (France) 02 - xiaohe
+  type: ss
+  server: 23.162.152.245
   port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 03 - xiaohe
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 14 - xiaohe
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 04 - xiaohe
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 05 - xiaohe
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 06 - xiaohe
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 07 - xiaohe
   type: vmess
   server: 46.105.222.153
   port: 1270
@@ -163,7 +73,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 15 - xiaohe
+- name: 🇫🇷 法国 (France) 08 - xiaohe
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -173,10 +83,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 16 - xiaohe
+  servername: 46.105.222.156
+- name: 🇫🇷 法国 (France) 09 - xiaohe
   type: vmess
-  server: 162.19.82.57
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -185,37 +95,111 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 17 - xiaohe
-  type: ss
-  server: 23.162.152.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: 🇫🇷 法国 (France) 18 - xiaohe
-  type: vless
-  server: 18.239.15.147
-  port: 443
-  uuid: f74514f6-6e00-4952-8e31-b6a619f1900f
+- name: 🇫🇷 法国 (France) 10 - xiaohe
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: djzrntowvoo42.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: djzrntowvoo42.cloudfront.net
-- name: 🇫🇷 法国 (France) 19 - xiaohe
+  servername: ''
+- name: 🇫🇷 法国 (France) 11 - xiaohe
   type: ss
-  server: 172.99.189.142
+  server: 38.109.228.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 20 - xiaohe
+- name: 🇫🇷 法国 (France) 12 - xiaohe
   type: vmess
   server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 13 - xiaohe
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 14 - xiaohe
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 15 - xiaohe
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 16 - xiaohe
+  type: vless
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇫🇷 法国 (France) 17 - xiaohe
+  type: vless
+  server: 18.65.40.49
+  port: 443
+  uuid: d9aeb9e5-754b-45f4-a940-94fbfd255c29
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: djb2br1cgydas.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: djb2br1cgydas.cloudfront.net
+- name: 🇫🇷 法国 (France) 18 - xiaohe
+  type: ss
+  server: leviko-fr4843.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 19 - xiaohe
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 20 - xiaohe
+  type: vmess
+  server: 91.134.35.72
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -225,51 +209,26 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇷 法国 (France) 21 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 22 - xiaohe
-  type: vmess
-  server: 79.137.99.183
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 23 - xiaohe
   type: vless
-  server: d2dxtqtyqwwoxb.cloudfront.net
+  server: 45.80.215.8
   port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: d2dxtqtyqwwoxb.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d2dxtqtyqwwoxb.cloudfront.net
-- name: 🇫🇷 法国 (France) 24 - xiaohe
-  type: ss
-  server: leviko-fr4843.shopingggg.ir
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 22 - xiaohe
+  type: vless
+  server: 45.80.215.8
   port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
-- name: 🇫🇷 法国 (France) 25 - xiaohe
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 23 - xiaohe
   type: vmess
-  server: 172.99.189.239
+  server: 46.105.222.156
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -278,7 +237,47 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 24 - xiaohe
+  type: vmess
+  server: 46.105.222.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 25 - xiaohe
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 26 - xiaohe
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 27 - xiaohe
+  type: vmess
+  server: 91.134.35.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 28 - xiaohe
   type: vless
   server: 54.37.136.194
   port: 2053
@@ -290,31 +289,9 @@ proxies:
     public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 27 - xiaohe
-  type: vmess
-  server: 46.105.222.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 28 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇫🇷 法国 (France) 29 - xiaohe
   type: vmess
-  server: 91.134.35.72
+  server: 46.105.222.155
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -325,42 +302,6 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇫🇷 法国 (France) 30 - xiaohe
   type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 31 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 32 - xiaohe
-  type: vless
-  server: d2dxtqtyqwwoxb.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: d2dxtqtyqwwoxb.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d2dxtqtyqwwoxb.cloudfront.net
-- name: 🇫🇷 法国 (France) 33 - xiaohe
-  type: vmess
   server: 172.99.189.239
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -370,64 +311,26 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 34 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 35 - xiaohe
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 36 - xiaohe
+- name: 🇫🇷 法国 (France) 31 - xiaohe
   type: ss
-  server: 167.17.64.22
+  server: 23.162.152.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 37 - xiaohe
+- name: 🇫🇷 法国 (France) 32 - xiaohe
   type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  server: 51.77.217.70
+  port: 2053
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 38 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 39 - xiaohe
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇫🇷 法国 (France) 33 - xiaohe
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -438,145 +341,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 40 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 41 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 42 - xiaohe
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 43 - xiaohe
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 44 - xiaohe
-  type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.156
-- name: 🇫🇷 法国 (France) 45 - xiaohe
-  type: vless
-  server: dgmhuqm87ko3p.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: dgmhuqm87ko3p.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: dgmhuqm87ko3p.cloudfront.net
-- name: 🇫🇷 法国 (France) 46 - xiaohe
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 47 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 48 - xiaohe
-  type: vmess
-  server: 46.105.222.155
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 49 - xiaohe
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 50 - xiaohe
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 51 - xiaohe
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 52 - xiaohe
+- name: 🇫🇷 法国 (France) 34 - xiaohe
   type: vless
   server: 51.77.217.70
   port: 2053
@@ -588,31 +353,13 @@ proxies:
     public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 53 - xiaohe
-  type: vmess
-  server: 46.105.222.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 35 - xiaohe
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 54 - xiaohe
-  type: vless
-  server: d1vz8dy683j0c3.cloudfront.net
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: d1vz8dy683j0c3.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d1vz8dy683j0c3.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -653,25 +400,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 33 - xiaohe
   - 🇫🇷 法国 (France) 34 - xiaohe
   - 🇫🇷 法国 (France) 35 - xiaohe
-  - 🇫🇷 法国 (France) 36 - xiaohe
-  - 🇫🇷 法国 (France) 37 - xiaohe
-  - 🇫🇷 法国 (France) 38 - xiaohe
-  - 🇫🇷 法国 (France) 39 - xiaohe
-  - 🇫🇷 法国 (France) 40 - xiaohe
-  - 🇫🇷 法国 (France) 41 - xiaohe
-  - 🇫🇷 法国 (France) 42 - xiaohe
-  - 🇫🇷 法国 (France) 43 - xiaohe
-  - 🇫🇷 法国 (France) 44 - xiaohe
-  - 🇫🇷 法国 (France) 45 - xiaohe
-  - 🇫🇷 法国 (France) 46 - xiaohe
-  - 🇫🇷 法国 (France) 47 - xiaohe
-  - 🇫🇷 法国 (France) 48 - xiaohe
-  - 🇫🇷 法国 (France) 49 - xiaohe
-  - 🇫🇷 法国 (France) 50 - xiaohe
-  - 🇫🇷 法国 (France) 51 - xiaohe
-  - 🇫🇷 法国 (France) 52 - xiaohe
-  - 🇫🇷 法国 (France) 53 - xiaohe
-  - 🇫🇷 法国 (France) 54 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -712,24 +440,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 33 - xiaohe
   - 🇫🇷 法国 (France) 34 - xiaohe
   - 🇫🇷 法国 (France) 35 - xiaohe
-  - 🇫🇷 法国 (France) 36 - xiaohe
-  - 🇫🇷 法国 (France) 37 - xiaohe
-  - 🇫🇷 法国 (France) 38 - xiaohe
-  - 🇫🇷 法国 (France) 39 - xiaohe
-  - 🇫🇷 法国 (France) 40 - xiaohe
-  - 🇫🇷 法国 (France) 41 - xiaohe
-  - 🇫🇷 法国 (France) 42 - xiaohe
-  - 🇫🇷 法国 (France) 43 - xiaohe
-  - 🇫🇷 法国 (France) 44 - xiaohe
-  - 🇫🇷 法国 (France) 45 - xiaohe
-  - 🇫🇷 法国 (France) 46 - xiaohe
-  - 🇫🇷 法国 (France) 47 - xiaohe
-  - 🇫🇷 法国 (France) 48 - xiaohe
-  - 🇫🇷 法国 (France) 49 - xiaohe
-  - 🇫🇷 法国 (France) 50 - xiaohe
-  - 🇫🇷 法国 (France) 51 - xiaohe
-  - 🇫🇷 法国 (France) 52 - xiaohe
-  - 🇫🇷 法国 (France) 53 - xiaohe
-  - 🇫🇷 法国 (France) 54 - xiaohe
 rules:
 - MATCH,PROXIES
