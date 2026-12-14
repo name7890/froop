@@ -6,35 +6,21 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   type: vless
-  server: 168.113.137.79
+  server: 146.185.242.74
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: cedar74.tidecanvas.top
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /api/wash/v74-de
     headers:
-      Host: ridge79.nookandladle.xyz
+      Host: cedar74.tidecanvas.top
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   type: vless
-  server: 168.113.137.79
-  port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
-  network: ws
-  ws-opts:
-    path: /api/ridge/r79-nl
-    headers:
-      Host: 168.113.137.79
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  type: vless
-  server: 168.113.137.79
+  server: ridge79.nookandladle.xyz
   port: 443
   uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
@@ -46,27 +32,20 @@ proxies:
     path: /api/ridge/r79-nl
     headers:
       Host: ridge79.nookandladle.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  type: ss
-  server: 130.49.189.158
-  port: 43558
-  cipher: chacha20-ietf-poly1305
-  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
-  udp: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   type: vless
-  server: journal14.pocketfern.top
-  port: 443
-  uuid: 7f7246a7-10f6-443e-8d2b-91a84403d257
+  server: 46.243.234.230
+  port: 2053
+  uuid: ecf8ecaa-2a11-43ac-93fb-8b02a11f4668
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: journal14.pocketfern.top
+  servername: burstwe.net
   network: ws
   ws-opts:
-    path: /api/editions/j14-de
+    path: /api/v2/events?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
-      Host: journal14.pocketfern.top
+      Host: burstwe.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,8 +54,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -85,7 +62,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
 rules:
 - MATCH,PROXIES
