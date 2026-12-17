@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
+        "🇱🇹 LT 01 - xiaohe",
+        "🇱🇹 LT 02 - xiaohe",
+        "🇱🇹 LT 03 - xiaohe",
+        "🇱🇹 LT 04 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇯🇵 日本 (Japan) 01 (家宽) - xiaohe"
+        "🇱🇹 LT 01 - xiaohe",
+        "🇱🇹 LT 02 - xiaohe",
+        "🇱🇹 LT 03 - xiaohe",
+        "🇱🇹 LT 04 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
