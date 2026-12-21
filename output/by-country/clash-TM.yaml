@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇲 TM 01 - xiaohe
   type: vmess
-  server: 212.60.154.15
-  port: 11371
+  server: 212.60.154.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇲 TM 02 - xiaohe
   type: ss
   server: 212.60.154.9
@@ -35,8 +35,8 @@ proxies:
   servername: ''
 - name: 🇹🇲 TM 04 - xiaohe
   type: vmess
-  server: 212.60.154.8
-  port: 1270
+  server: 212.60.154.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -46,7 +46,7 @@ proxies:
   servername: ''
 - name: 🇹🇲 TM 05 - xiaohe
   type: vmess
-  server: 212.60.154.17
+  server: 212.60.154.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
