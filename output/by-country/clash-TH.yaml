@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - xiaohe
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 02 - xiaohe
   type: vmess
   server: 82.110.49.17
@@ -28,16 +28,31 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇭 TH 03 - xiaohe
   type: vmess
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.17
+  servername: ''
 - name: 🇹🇭 TH 04 - xiaohe
+  type: vmess
+  server: 8.213.195.38
+  port: 31674
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /111
+    headers:
+      Host: None
+- name: 🇹🇭 TH 05 - xiaohe
   type: vmess
   server: 82.110.49.6
   port: 11371
@@ -48,39 +63,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇹🇭 TH 05 - xiaohe
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇭 TH 06 - xiaohe
   type: vmess
-  server: 82.110.49.6
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.49.6
-- name: 🇹🇭 TH 07 - xiaohe
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +85,6 @@ proxy-groups:
   - 🇹🇭 TH 04 - xiaohe
   - 🇹🇭 TH 05 - xiaohe
   - 🇹🇭 TH 06 - xiaohe
-  - 🇹🇭 TH 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +96,5 @@ proxy-groups:
   - 🇹🇭 TH 04 - xiaohe
   - 🇹🇭 TH 05 - xiaohe
   - 🇹🇭 TH 06 - xiaohe
-  - 🇹🇭 TH 07 - xiaohe
 rules:
 - MATCH,PROXIES
